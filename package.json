@@ -1,0 +1,13 @@
+{
+  "name": "oorderit-web",
+  "version": "4.2.0",
+  "private": true,
+  "description": "QR-based car-side ordering marketplace demo",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22.16.0"
+  }
+}

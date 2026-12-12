@@ -1,0 +1,1 @@
+The QRCode implementation in `QRCode/` is vendored from the qrcode-terminal package distributed with npm. Its source files identify Kazuhiko Arase (2009) and the MIT license; the distribution's Apache 2.0 license is included in LICENSE-qrcode-terminal. Original source notices are preserved.
