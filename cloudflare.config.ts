@@ -1,7 +1,7 @@
 import { bindings, defineConfig, exports } from 'cf/config';
 export default defineConfig({
   worker: {
-    name: 'oorderit-showcase',
+    name: 'carbitee',
     entrypoint: './worker.mjs',
     compatibilityDate: '2026-12-13',
     compatibilityFlags: ['nodejs_compat'],
