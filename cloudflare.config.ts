@@ -7,8 +7,7 @@ export default defineConfig({
     compatibilityFlags: ['nodejs_compat'],
     exports: { DemoStore: exports.durableObject({ storage: 'sqlite' }) },
     env: {
-      DEMO_STORE: bindings.durableObject({ worker: 'oorderit-showcase', exportName: 'DemoStore' }),
-      DEMO_ACCESS_KEY: bindings.secret(),
+      DEMO_STORE: bindings.durableObject({ worker: 'oorderit-showcase', exportName: 'DemoStore' })
     },
   },
 });
