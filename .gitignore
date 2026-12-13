@@ -1,0 +1,10 @@
+.env
+data/
+node_modules/
+*.log
+
+node_modules/
+.cloudflare/
+.dev.vars
+.dev.vars.*
+!.dev.vars.example
